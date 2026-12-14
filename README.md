@@ -1,6 +1,6 @@
 # SkillSwap — Teach One Hour. Learn One Hour.
 
-live demo: skillswap-n7b5d01e4-bibhutibhusanpadhi2-8214.vercel.app
+live demo : skillswapbi.vercel.app
 
 SkillSwap is a peer-to-peer learning exchange for students. Members teach skills they know to earn credits after a session is completed, then use credits to learn from another member.
 
